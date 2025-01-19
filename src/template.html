@@ -4,10 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wheatherly</title>
+    <link rel="icon" href="./media/logos/image.png">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Jersey+15&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
     </style>
     <style>
+        *{
+            border: 2px solid black;
+        }
         body {
             font-family: 'Roboto Condensed', sans-serif;
         }
@@ -17,7 +21,17 @@
     </style>
 </head>
 <body>
-    <h1 class="jersey-15-regular">Wheatherly</h1>
-    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat sint aperiam, voluptatibus tempora animi tempore nisi nulla sit praesentium? Sapiente debitis qui aut harum atque rerum omnis nemo et ratione.</p>
+    <h1 class="jersey-15-regular">Weatherly</h1>
+    <div id="test"></div>
+    <div id="container">
+        <div id="header">
+            <input type="text" id="search">
+            <button id="search-button">S</button>
+            <button id="toggle-unit">&#8457</button>
+        </div>
+        <div id="parent-current-weather"></div>
+        <div id="parent-hourly-forecast"></div>        
+        <div id="parent-daily-forecast"></div>
+    </div>
 </body>
 </html>
