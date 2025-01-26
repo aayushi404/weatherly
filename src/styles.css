@@ -1,3 +1,8 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
 body {
   font-family: "Roboto Condensed", serif;
   font-optical-sizing: auto;
@@ -9,4 +14,18 @@ body {
     font-weight: 700;
     font-style: normal;
   }
-  
+
+.main-weather{
+  background-color: blue;
+  display: flex;
+}
+#other-card{
+  background-color: burlywood;
+  display: flex;
+}
+.days{
+  display: flex;
+}
+.hours{
+  display: flex;
+}

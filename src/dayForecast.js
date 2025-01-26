@@ -4,6 +4,7 @@ import rain from "./media/logos/rainy.svg";
 
 export function dayForecastCard(data) {
     const dayForecast = document.createElement("div");
+    dayForecast.classList.add("days")
     dayForecast.classList.add("day-forecast");
     for (let i = 1; i < 4; i++) {
         let currDay = data.forecast.forecastday[i];

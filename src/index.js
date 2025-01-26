@@ -3,6 +3,7 @@ import { hourlyForecastCard } from "./hourlyForecast";
 import { dayForecastCard } from "./dayForecast";
 import { getForecast } from "./wheatherInfo";
 import { unit, toggleUnit } from "./globalVariable";
+import "./styles.css"
 updateCurrent("patna");
 
 function updater(forecast) {

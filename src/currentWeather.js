@@ -16,7 +16,7 @@ export function currentWeatherCard(data) {
 
     const otherWeather = document.createElement("div");
     otherWeather.classList.add("main-weather");
-
+    otherWeather.setAttribute("id", "other-card")
     const h1 = document.createElement("h1");
     h1.textContent = data.location.name;
     const country = document.createElement("p");

@@ -6,7 +6,7 @@ import hot from "./media/logos/hot.svg";
 
 export function hourlyForecastCard(data) {
     const hourForecast = document.createElement("div");
-    hourForecast.classList.add("hour-forecast");
+    hourForecast.classList.add("hours");
     const firstDayHourArr = data.forecast.forecastday[0].hour;
     const secondDayHourArr = data.forecast.forecastday[1].hour;
     const currentTime = data.location.localtime.slice(11,13)*1;
